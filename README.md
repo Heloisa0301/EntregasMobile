@@ -1,4 +1,4 @@
-<img width="304" height="602" alt="Frame 1 (Bezel)" src="https://github.com/user-attachments/assets/8b073ed3-abd2-42dd-b7dd-b6f92078e21d" />Requisitos - Mobile - Calculadora 
+Requisitos - Mobile - Calculadora 
 
 OBJETIVO
 Detalhar todas as funcionalidades de uma calculadora bem como as etapas que auxiliam o desenvolvimento.
