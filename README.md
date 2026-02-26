@@ -1,6 +1,7 @@
 Requisitos - Mobile - Calculadora 
 
 OBJETIVO
+
 Detalhar todas as funcionalidades de uma calculadora bem como as etapas que auxiliam o desenvolvimento.
 
 REQUISITOS FUNCIONAIS
